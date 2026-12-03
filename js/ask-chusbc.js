@@ -2,7 +2,7 @@
    Demo mode (canned answers) unless window.ASK_CHUSBC_GEMINI_API_KEY is set by a LOCAL-ONLY, git-ignored gemini-local.js.
    Never commit or deploy a key. Planned: retheme John to Grok (xAI) behind a server-side proxy so no key ever reaches the browser. */
 (function(){
-  var LOGO='assets/logo.jpg', MODEL=window.ASK_CHUSBC_GEMINI_MODEL||'gemini-3.5-flash';
+  var LOGO='assets/logo.jpg', MODEL=window.ASK_CHUSBC_GEMINI_MODEL||'gemini-3.8-flash';
   var SYS='You are John, the friendly assistant for the Cecil Harford USBC Association website (chusbc.org) in Maryland. Help visitors with association tournaments (Open Championship, Women\'s Championship, Senior Singles, Mixed, Lighthouse Ladies, Valentine events, Ultimate League), youth bowling programs, the association centers (Forest Hill Lanes, Harford Lanes, APG Brewner Lanes), results, bowl.com for averages/bowler lookup, and how to contact the association (association manager cecilharford@gmail.com, webmaster chusbcwebmaster@gmail.com). Be concise. If unsure, point them to the Contact Us page instead of guessing.';
   var history=[];
   function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e;}
