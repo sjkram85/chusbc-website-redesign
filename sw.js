@@ -2,7 +2,7 @@
  *
  * Paths are relative to this file, which must live next to index.html
  * (the site root). That keeps it working both on the GitHub Pages preview
- * (/CHUSBC-Website-Redesign/) and later on https://chusbc.org/ (root).
+ * (/chusbc-website-redesign/) and later on https://chusbc.org/ (root).
  *
  * Strategies:
  *   - App shell: precached on install
